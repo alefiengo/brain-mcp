@@ -1,0 +1,13 @@
+# Paraphrases with a single relevant document among fourteen topics.
+- query: how to organize myself to stay focused at work without distractions
+  relevant: focus.md
+- query: remember user preferences between conversations with an AI
+  relevant: memory.md
+- query: what does a tomato need to grow in a pot
+  relevant: garden.md
+- query: a simple recipe for eating vegetables without spending much time in the kitchen
+  relevant: cooking.md
+- query: recover my documents if my computer breaks down
+  relevant: backup.md
+- query: how to see Saturn through a telescope at night
+  relevant: astronomy.md

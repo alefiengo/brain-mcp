@@ -1,0 +1,6 @@
+# Copy as brain.toml at each project's root (local configuration, not tracked).
+[brain]
+vault = "/path/to/this-project-vault"
+# Optional: absolute path or path relative to the project, always outside the vault.
+# If omitted, uses <project>/.brain/projects/<project-and-vault-hash>.
+# index_dir = "/path/to/project/.brain/my-project-codex"

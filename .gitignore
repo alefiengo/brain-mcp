@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+brain_mcp.egg-info/
+dist/
+brain-mcp*.md
+.brain/
+/brain.toml
+/.codex/config.toml
+/opencode.json
+
+# Local credentials and reports
+.env
+.env.*
+!.env.example
+htmlcov/
+coverage.xml
+build/
+*.egg-info/
+
+# Local ONNX Runtime telemetry
+:memory:.ses
+
+# Keep synthetic note fixtures visible even with a global notes/ ignore rule.
+!/tests/fixtures/vault/notes/
+!/tests/fixtures/vault/notes/*.md
