@@ -1,0 +1,6 @@
+# Copiar como brain.toml en la raíz de cada proyecto (config local, no versionada).
+[brain]
+vault = "/ruta/al/vault-de-este-proyecto"
+# Opcional: ruta absoluta o relativa al proyecto, siempre fuera del vault.
+# Si se omite, usa <proyecto>/.brain/projects/<hash-proyecto-y-vault>.
+# index_dir = "/ruta/al/proyecto/.brain/mi-proyecto-codex"

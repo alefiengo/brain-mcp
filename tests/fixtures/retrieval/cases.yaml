@@ -1,0 +1,13 @@
+# Paráfrasis con un único documento relevante entre catorce temas.
+- query: cómo organizarme para trabajar enfocado sin distracciones
+  relevant: focus.md
+- query: recordar las preferencias del usuario entre conversaciones con una IA
+  relevant: memory.md
+- query: qué necesita un tomate para crecer en una maceta
+  relevant: garden.md
+- query: una receta sencilla para comer vegetales sin pasar mucho tiempo en la cocina
+  relevant: cooking.md
+- query: recuperar mis documentos si se rompe el ordenador
+  relevant: backup.md
+- query: how to see Saturn through a telescope at night
+  relevant: astronomy.md

@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+brain_mcp.egg-info/
+dist/
+brain-mcp*.md
+.brain/
+/brain.toml
+/.codex/config.toml
+/opencode.json
+
+# Credenciales y reportes locales
+.env
+.env.*
+!.env.example
+htmlcov/
+coverage.xml
+build/
+*.egg-info/
+
+# Telemetría local de ONNX Runtime
+:memory:.ses
