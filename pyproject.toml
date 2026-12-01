@@ -17,10 +17,10 @@ classifiers = [
 ]
 
 dependencies = [
-    "apsw>=3.53.4.0",
-    "fastembed>=0.8.1",
-    "fastmcp>=4",
-    "pyyaml>=6",
+    "apsw>=3.54.1.0",
+    "fastembed>=0.9.1",
+    "fastmcp>=4.2.6",
+    "pyyaml>=6.0.4",
     "sqlite-vec>=0.1.9",
     "watchfiles>=1.3.0",
 ]
@@ -35,14 +35,14 @@ brain-mcp = "brain_mcp.cli:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=8",
-    "pytest-asyncio>=1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=6",
-    "ruff>=0.14",
+    "ruff>=0.17.6",
 ]
 
 [build-system]
-requires = ["hatchling>=1.27"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
